@@ -1,4 +1,7 @@
 payload:
+  # 账号验证
+  - DOMAIN-SUFFIX,auth0.com
+
   # Claude / Anthropic
   - DOMAIN-SUFFIX,claude.ai
   - DOMAIN-SUFFIX,claude.com
