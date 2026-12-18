@@ -1,6 +1,7 @@
 payload:
-  # 账号验证
+  # 账号验证/bitwarden
   - DOMAIN-SUFFIX,auth0.com
+  - DOMAIN-SUFFIX,bitwarden.com
 
   # Claude / Anthropic
   - DOMAIN-SUFFIX,claude.ai
