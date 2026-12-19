@@ -34,6 +34,7 @@ payload:
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,metaaivm.com
   - DOMAIN-SUFFIX,muse.ai
+  - DOMAIN-SUFFIX,meta.com
 
   # xAI / Grok
   - DOMAIN-SUFFIX,grok.com
